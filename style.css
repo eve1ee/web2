@@ -1,0 +1,164 @@
+/* Cookie Corner - style.css */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #493326;
+    background: #fbf6ee;
+    line-height: 1.7;
+}
+
+body > h1,
+body > h2,
+body > p,
+body > ul,
+body > ol,
+body > a,
+body > img {
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    margin-top: 20px;
+    margin-bottom: 12px;
+    color: #70452f;
+    text-align: center;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+h2 {
+    margin-top: 32px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    color: #805438;
+    border-bottom: 2px solid #e8d7c3;
+}
+
+p {
+    text-align: center;
+    color: #806b5b;
+}
+
+ul,
+ol {
+    padding: 22px 28px 22px 48px;
+    background: #fffdf9;
+    border: 1px solid #eee1d2;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(91, 61, 39, 0.06);
+}
+
+li {
+    padding: 5px 4px;
+}
+
+a {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 11px 22px;
+    color: #fffaf4;
+    background: #8a5b3d;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+a:hover {
+    background: #68432f;
+    transform: translateY(-2px);
+}
+
+body > a {
+    display: table;
+    margin: 30px auto 0;
+}
+
+.recipe-photo {
+    display: block;
+    width: min(100%, 520px);
+    height: auto;
+    margin: 24px auto;
+    border-radius: 20px;
+}
+
+.recipe-tools {
+    max-width: 760px;
+    margin: 18px auto;
+    padding: 16px 20px;
+    background: #f1e5d7;
+    border-radius: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.recipe-tools p {
+    margin: 4px 0;
+    text-align: left;
+    color: #604632;
+}
+
+.ingredient-item {
+    list-style: none;
+}
+
+.ingredient-item label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.ingredient-item input {
+    margin-top: 7px;
+    accent-color: #8a5b3d;
+}
+
+.ingredient-item.is-checked span {
+    color: #9b8b7d;
+    text-decoration: line-through;
+}
+
+.home-recipes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    max-width: 760px;
+    margin: 24px auto;
+}
+
+.home-recipes a {
+    display: block;
+    margin: 0;
+    padding: 22px 14px;
+    text-align: center;
+    background: #fffdf9;
+    color: #70452f;
+    border: 1px solid #ead9c7;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(91, 61, 39, 0.06);
+}
+
+.home-recipes a:hover {
+    color: white;
+    background: #8a5b3d;
+}
+
+@media (max-width: 560px) {
+    body {
+        padding: 26px 16px;
+    }
+
+    .home-recipes {
+        grid-template-columns: 1fr;
+    }
+
+    ul,
+    ol {
+        padding-left: 38px;
+    }
+}
